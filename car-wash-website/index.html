@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Wash Pro - Professional Car Cleaning Services</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Car Wash Pro</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Welcome to Car Wash Pro</h1>
+        <p>Your car deserves the best. Professional, eco-friendly car washing services.</p>
+        <a href="#contact" class="btn">Book Your Wash</a>
+    </section>
+
+    <section id="services">
+        <h2>Our Services</h2>
+        <div class="service-list">
+            <div class="service">
+                <h3>Basic Exterior Wash</h3>
+                <p>Thorough exterior cleaning, rinse, and dry.</p>
+                <p class="price">$15</p>
+                <button class="btn service-btn" data-service="basic">Book Now</button>
+            </div>
+            <div class="service">
+                <h3>Full Interior & Exterior</h3>
+                <p>Complete cleaning inside and out, including vacuuming.</p>
+                <p class="price">$50</p>
+                <button class="btn service-btn" data-service="full">Book Now</button>
+            </div>
+            <div class="service">
+                <h3>Premium Wax & Polish</h3>
+                <p>Shine and protect your car's finish.</p>
+                <p class="price">$30</p>
+                <button class="btn service-btn" data-service="premium">Book Now</button>
+            </div>
+            <div class="service">
+                <h3>Engine Detailing</h3>
+                <p>Deep clean and protect your engine bay.</p>
+                <p class="price">$40</p>
+                <button class="btn service-btn" data-service="engine">Book Now</button>
+            </div>
+            <div class="service">
+                <h3>Tire Shine & Protection</h3>
+                <p>Clean and protect tires and wheels.</p>
+                <p class="price">$20</p>
+                <button class="btn service-btn" data-service="tire">Book Now</button>
+            </div>
+            <div class="service">
+                <h3>Complete Package</h3>
+                <p>All services included for the ultimate experience.</p>
+                <p class="price">$120</p>
+                <button class="btn service-btn" data-service="complete">Book Now</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>At Car Wash Pro, we use only the highest quality, eco-friendly products to ensure your vehicle looks its best. Our experienced team is committed to providing exceptional service with attention to detail.</p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <div class="contact-content">
+            <div class="contact-info">
+                <h3>Get In Touch</h3>
+                <p><strong>Address:</strong> 123 Clean Street, Auto City, AC 12345</p>
+                <p><strong>Phone:</strong> (555) 123-4567</p>
+                <p><strong>Email:</strong> info@carwashpro.com</p>
+                <p><strong>Hours:</strong> Mon-Sat: 8AM-6PM, Sun: 10AM-4PM</p>
+            </div>
+            <form id="contact-form">
+                <input type="text" id="name" placeholder="Your Name" required>
+                <input type="email" id="email" placeholder="Your Email" required>
+                <input type="tel" id="phone" placeholder="Your Phone">
+                <select id="service">
+                    <option value="">Select Service</option>
+                    <option value="basic">Basic Exterior Wash - $15</option>
+                    <option value="full">Full Interior & Exterior - $50</option>
+                    <option value="premium">Premium Wax & Polish - $30</option>
+                    <option value="engine">Engine Detailing - $40</option>
+                    <option value="tire">Tire Shine & Protection - $20</option>
+                    <option value="complete">Complete Package - $120</option>
+                </select>
+                <input type="datetime-local" id="appointment-date" placeholder="Preferred Date & Time">
+                <textarea id="message" placeholder="Additional Message"></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Car Wash Pro. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
